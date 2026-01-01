@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-label="Activity and Skill Overview">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="350" viewBox="0 0 420 350" role="img" aria-label="Developer Skill Radar">
   <defs>
     <filter id="dotGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="1.4" result="blur" />
@@ -8,80 +8,49 @@
       </feMerge>
     </filter>
   </defs>
-
-  <!-- Left column: GitHub-native Activity & Skill Overview -->
-  <text x="16" y="34" fill="#e6edf3" font-size="15" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Activity &amp; Skill Overview</text>
-  <g transform="translate(16, 61)" fill="#8b949e">
-    <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" />
-  </g>
-  <text x="42" y="66" fill="#e6edf3" font-size="14" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Active repositories</text>
-  <text x="42" y="88" fill="#58a6ff" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">VIE-NguyenThanhTam/vat-li-nang-luong-3d</text>
-  <text x="42" y="112" fill="#58a6ff" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">VIE-NguyenThanhTam/agy-fast-neo</text>
-  <text x="42" y="136" fill="#e6edf3" font-size="14" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">and 1 other repository</text>
-
-  <text x="16" y="164" fill="#8b949e" font-size="13" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">8 commits · 3 public repos · 2.6 MB · 6 languages</text>
-
-  <g transform="translate(20, 196)">
-    <circle cx="5" cy="0" r="5" fill="#2f81f7" />
-    <text x="20" y="0" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" dominant-baseline="central">Account Total</text>
-  </g>
-  <g transform="translate(20, 222)">
-    <circle cx="5" cy="0" r="5" fill="#f01d73" />
-    <text x="20" y="0" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" dominant-baseline="central">Web &amp; 3D Focus</text>
-  </g>
-  <g transform="translate(20, 248)">
-    <circle cx="5" cy="0" r="5" fill="#3fb950" />
-    <text x="20" y="0" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" dominant-baseline="central">Core Tooling</text>
-  </g>
-  <text x="16" y="330" fill="#8b949e" font-size="12" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Auto-synced via GitHub Actions</text>
-
-  <!-- Center hairline divider matching GitHub's native Activity overview -->
-  <line x1="398" y1="20" x2="398" y2="340" stroke="#30363d" stroke-width="1" />
-
-  <!-- Right column: 7-axis neon radar -->
-  <circle cx="630" cy="182" r="128" fill="none" stroke="#8b949e" stroke-width="1.35" stroke-opacity="0.65" />
-  <line x1="630" y1="182" x2="630.0" y2="54.0" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
-  <line x1="630" y1="182" x2="730.1" y2="102.2" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
-  <line x1="630" y1="182" x2="754.8" y2="210.5" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
-  <line x1="630" y1="182" x2="685.5" y2="297.3" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
-  <line x1="630" y1="182" x2="574.5" y2="297.3" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
-  <line x1="630" y1="182" x2="505.2" y2="210.5" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
-  <line x1="630" y1="182" x2="529.9" y2="102.2" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
+  <circle cx="210" cy="175" r="128" fill="none" stroke="#8b949e" stroke-width="1.35" stroke-opacity="0.65" />
+  <line x1="210" y1="175" x2="210.0" y2="47.0" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
+  <line x1="210" y1="175" x2="310.1" y2="95.2" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
+  <line x1="210" y1="175" x2="334.8" y2="203.5" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
+  <line x1="210" y1="175" x2="265.5" y2="290.3" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
+  <line x1="210" y1="175" x2="154.5" y2="290.3" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
+  <line x1="210" y1="175" x2="85.2" y2="203.5" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
+  <line x1="210" y1="175" x2="109.9" y2="95.2" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
   <g>
-    <polygon points="630.0,87.2 725.2,106.1 740.9,207.3 682.3,290.5 584.4,276.8 531.3,204.5 539.4,109.7" fill="#2f81f7" fill-opacity="0.22" stroke="#2f81f7" stroke-width="2.4" stroke-linejoin="round" />
-    <circle cx="630.0" cy="87.2" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
-    <circle cx="725.2" cy="106.1" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
-    <circle cx="740.9" cy="207.3" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
-    <circle cx="682.3" cy="290.5" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
-    <circle cx="584.4" cy="276.8" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
-    <circle cx="531.3" cy="204.5" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
-    <circle cx="539.4" cy="109.7" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <polygon points="210.0,77.8 305.2,99.1 320.9,200.3 262.3,283.5 164.4,269.8 110.5,197.7 119.4,102.7" fill="#2f81f7" fill-opacity="0.22" stroke="#2f81f7" stroke-width="2.4" stroke-linejoin="round" />
+    <circle cx="210.0" cy="77.8" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <circle cx="305.2" cy="99.1" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <circle cx="320.9" cy="200.3" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <circle cx="262.3" cy="283.5" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <circle cx="164.4" cy="269.8" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <circle cx="110.5" cy="197.7" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <circle cx="119.4" cy="102.7" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
   </g>
   <g>
-    <polygon points="630.0,109.5 694.3,130.7 745.6,208.4 676.5,278.5 605.2,233.5 561.8,197.6 571.8,135.6" fill="#f01d73" fill-opacity="0.26" stroke="#f01d73" stroke-width="2.4" stroke-linejoin="round" />
-    <circle cx="630.0" cy="109.5" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
-    <circle cx="694.3" cy="130.7" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
-    <circle cx="745.6" cy="208.4" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
-    <circle cx="676.5" cy="278.5" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
-    <circle cx="605.2" cy="233.5" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
-    <circle cx="561.8" cy="197.6" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
-    <circle cx="571.8" cy="135.6" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
+    <polygon points="210.0,102.5 274.3,123.7 325.6,201.4 256.5,271.5 185.2,226.5 141.8,190.6 151.8,128.6" fill="#f01d73" fill-opacity="0.26" stroke="#f01d73" stroke-width="2.4" stroke-linejoin="round" />
+    <circle cx="210.0" cy="102.5" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
+    <circle cx="274.3" cy="123.7" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
+    <circle cx="325.6" cy="201.4" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
+    <circle cx="256.5" cy="271.5" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
+    <circle cx="185.2" cy="226.5" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
+    <circle cx="141.8" cy="190.6" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
+    <circle cx="151.8" cy="128.6" r="5.5" fill="#f01d73" filter="url(#dotGlow)" />
   </g>
   <g>
-    <polygon points="630.0,136.6 724.1,107.0 657.5,188.3 676.2,278.0 605.2,233.5 544.4,201.5 553.6,121.1" fill="#3fb950" fill-opacity="0.22" stroke="#3fb950" stroke-width="2.4" stroke-linejoin="round" />
-    <circle cx="630.0" cy="136.6" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
-    <circle cx="724.1" cy="107.0" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
-    <circle cx="657.5" cy="188.3" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
-    <circle cx="676.2" cy="278.0" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
-    <circle cx="605.2" cy="233.5" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
-    <circle cx="544.4" cy="201.5" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
-    <circle cx="553.6" cy="121.1" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
+    <polygon points="210.0,129.6 304.1,100.0 237.5,181.3 256.2,271.0 185.2,226.5 124.4,194.5 133.6,114.1" fill="#3fb950" fill-opacity="0.22" stroke="#3fb950" stroke-width="2.4" stroke-linejoin="round" />
+    <circle cx="210.0" cy="129.6" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
+    <circle cx="304.1" cy="100.0" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
+    <circle cx="237.5" cy="181.3" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
+    <circle cx="256.2" cy="271.0" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
+    <circle cx="185.2" cy="226.5" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
+    <circle cx="124.4" cy="194.5" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
+    <circle cx="133.6" cy="114.1" r="5.5" fill="#3fb950" filter="url(#dotGlow)" />
   </g>
-  <text x="630.0" y="36.0" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(0 630.0 36.0)">Commits</text>
-  <text x="744.1" y="91.0" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(51.43 744.1 91.0)">TypeScript / JS</text>
-  <text x="772.3" y="214.5" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(102.86 772.3 214.5)">Web / 3D</text>
-  <text x="694.2" y="315.3" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(-25.71 694.2 315.3)">Code Volume</text>
-  <text x="565.8" y="315.3" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(25.71 565.8 315.3)">Repos</text>
-  <text x="487.7" y="214.5" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(-102.86 487.7 214.5)">Activity</text>
-  <text x="515.9" y="91.0" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(-51.43 515.9 91.0)">Impact</text>
+  <text x="210.0" y="27.0" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(0 210.0 27.0)">Commits</text>
+  <text x="325.7" y="82.7" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(51.43 325.7 82.7)">TypeScript / JS</text>
+  <text x="354.3" y="207.9" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(102.86 354.3 207.9)">Web / 3D</text>
+  <text x="275.1" y="310.1" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(-25.71 275.1 310.1)">Code Volume</text>
+  <text x="144.9" y="310.1" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(25.71 144.9 310.1)">Repos</text>
+  <text x="65.7" y="207.9" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(-102.86 65.7 207.9)">Activity</text>
+  <text x="94.3" y="82.7" fill="#e6edf3" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(-51.43 94.3 82.7)">Impact</text>
 </svg>
