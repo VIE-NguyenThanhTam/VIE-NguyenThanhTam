@@ -3,7 +3,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const OUT_SVG = join(__dirname, '..', 'radar-stats.svg');
+const ROOT = join(__dirname, '..');
 
 const TOKEN = process.env.GITHUB_TOKEN;
 const USER = process.env.GITHUB_USER || 'VIE-NguyenThanhTam';
@@ -152,7 +152,6 @@ const totalContribs = ly.contributionCalendar?.totalContributions || 0;
 const lyActiveDays = activeDays(ly);
 const r90ActiveDays = activeDays(r90);
 
-// Classify repos for the two overlapping highlight layers
 const webRepos = repos.filter(r => {
   const names = (r.languages?.edges || []).map(e => e.node.name);
   return names.includes('HTML') || names.includes('CSS') || /3d|web|book|vat-li/i.test(r.name);
@@ -169,13 +168,13 @@ const totalInteractions = ly.totalIssueContributions + ly.totalPullRequestContri
 const r90Interactions = r90.totalIssueContributions + r90.totalPullRequestContributions + r90.totalPullRequestReviewContributions;
 
 const axes = [
-  { label: 'Commits',        rot: 0,       rOff: 22 },
-  { label: 'TypeScript / JS',rot: 51.43,   rOff: 22 },
-  { label: 'Web / 3D',       rot: 102.86,  rOff: 22 },
-  { label: 'Code Volume',    rot: -25.71,  rOff: 24 },
-  { label: 'Repos',          rot: 25.71,   rOff: 24 },
-  { label: 'Activity',       rot: -102.86, rOff: 22 },
-  { label: 'Impact',         rot: -51.43,  rOff: 22 },
+  { label: 'Commits',         rot: 0,       rOff: 18 },
+  { label: 'TypeScript / JS', rot: 51.43,   rOff: 18 },
+  { label: 'Web / 3D',        rot: 102.86,  rOff: 18 },
+  { label: 'Code Volume',     rot: -25.71,  rOff: 20 },
+  { label: 'Repos',           rot: 25.71,   rOff: 20 },
+  { label: 'Activity',        rot: -102.86, rOff: 18 },
+  { label: 'Impact',          rot: -51.43,  rOff: 18 },
 ];
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -210,14 +209,45 @@ const toolVals = [
   norm(sumStarsForks(toolList) * 3 + countLangs(toolList) * 2 + toolList.length, 18, 0.24, 0.86),
 ];
 
-const series = [
-  { name: 'Account Total',   color: '#2b64ff', fillOp: 0.24, vals: accountVals },
-  { name: 'Web & 3D Focus',  color: '#f01d73', fillOp: 0.28, vals: webVals },
-  { name: 'Core Tooling',    color: '#44db46', fillOp: 0.24, vals: toolVals },
-];
+const codeMb = (totalDiskKb / 1024).toFixed(1);
+const topRepos = repos
+  .filter(r => r.name !== USER)
+  .slice(0, 2)
+  .map(r => `${USER}/${r.name}`);
+const otherCount = Math.max(0, repos.length - topRepos.length);
 
-const W = 760, H = 565;
-const cx = 380, cy = 246, R = 174;
+const THEMES = {
+  dark: {
+    file: 'radar-stats-dark.svg',
+    text: '#e6edf3',
+    muted: '#8b949e',
+    link: '#58a6ff',
+    divider: '#30363d',
+    ring: '#8b949e',
+    ringOp: '0.65',
+    spokeOp: '0.38',
+    blue: '#2f81f7',
+    magenta: '#f01d73',
+    green: '#3fb950',
+  },
+  light: {
+    file: 'radar-stats-light.svg',
+    text: '#1f2328',
+    muted: '#656d76',
+    link: '#0969da',
+    divider: '#d0d7de',
+    ring: '#656d76',
+    ringOp: '0.65',
+    spokeOp: '0.35',
+    blue: '#0969da',
+    magenta: '#d91b68',
+    green: '#1a7f37',
+  },
+};
+
+const W = 860, H = 360;
+const cx = 630, cy = 182, R = 128;
+const font = `-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif`;
 
 const pt = (i, frac, extraR = 0) => {
   const deg = -90 + i * (360 / 7);
@@ -227,72 +257,96 @@ const pt = (i, frac, extraR = 0) => {
 };
 const f = n => n.toFixed(1);
 
-const spokes = axes.map((_, i) => {
-  const [x, y] = pt(i, 1);
-  return `  <line x1="${cx}" y1="${cy}" x2="${f(x)}" y2="${f(y)}" stroke="#d0d4dc" stroke-width="1" stroke-opacity="0.55" />`;
-}).join('\n');
+function buildSvg(theme) {
+  const series = [
+    { name: 'Account Total',  color: theme.blue,    fillOp: 0.22, vals: accountVals },
+    { name: 'Web & 3D Focus', color: theme.magenta, fillOp: 0.26, vals: webVals },
+    { name: 'Core Tooling',   color: theme.green,   fillOp: 0.22, vals: toolVals },
+  ];
 
-const polygons = series.map(s => {
-  const pts = s.vals.map((v, i) => pt(i, v));
-  const ptsStr = pts.map(([x, y]) => `${f(x)},${f(y)}`).join(' ');
-  const dots = pts.map(([x, y]) =>
-    `    <circle cx="${f(x)}" cy="${f(y)}" r="7" fill="${s.color}" filter="url(#dotGlow)" />`
-  ).join('\n');
-  return `  <g>
-    <polygon points="${ptsStr}" fill="${s.color}" fill-opacity="${s.fillOp}" stroke="${s.color}" stroke-width="3" stroke-linejoin="round" />
+  const spokes = axes.map((_, i) => {
+    const [x, y] = pt(i, 1);
+    return `  <line x1="${cx}" y1="${cy}" x2="${f(x)}" y2="${f(y)}" stroke="${theme.ring}" stroke-width="1" stroke-opacity="${theme.spokeOp}" />`;
+  }).join('\n');
+
+  const polygons = series.map(s => {
+    const pts = s.vals.map((v, i) => pt(i, v));
+    const ptsStr = pts.map(([x, y]) => `${f(x)},${f(y)}`).join(' ');
+    const dots = pts.map(([x, y]) =>
+      `    <circle cx="${f(x)}" cy="${f(y)}" r="5.5" fill="${s.color}" filter="url(#dotGlow)" />`
+    ).join('\n');
+    return `  <g>
+    <polygon points="${ptsStr}" fill="${s.color}" fill-opacity="${s.fillOp}" stroke="${s.color}" stroke-width="2.4" stroke-linejoin="round" />
 ${dots}
   </g>`;
-}).join('\n');
+  }).join('\n');
 
-const labels = axes.map((a, i) => {
-  const [x, y] = pt(i, 1, a.rOff);
-  return `  <text x="${f(x)}" y="${f(y)}" fill="#e2e6ee" font-size="18" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(${a.rot} ${f(x)} ${f(y)})">${esc(a.label)}</text>`;
-}).join('\n');
+  const labels = axes.map((a, i) => {
+    const [x, y] = pt(i, 1, a.rOff);
+    return `  <text x="${f(x)}" y="${f(y)}" fill="${theme.text}" font-size="13.5" font-weight="500" font-family="${font}" text-anchor="middle" dominant-baseline="central" transform="rotate(${a.rot} ${f(x)} ${f(y)})">${esc(a.label)}</text>`;
+  }).join('\n');
 
-const legendItems = [
-  { name: 'Account Total',  color: '#2b64ff', x: 168 },
-  { name: 'Web & 3D Focus', color: '#f01d73', x: 344 },
-  { name: 'Core Tooling',   color: '#44db46', x: 526 },
-];
-const legend = legendItems.map(it =>
-  `  <g transform="translate(${it.x}, 498)">
-    <circle cx="0" cy="0" r="6" fill="${it.color}" />
-    <text x="14" y="0" fill="#c9d1d9" font-size="14" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" dominant-baseline="central">${esc(it.name)}</text>
-  </g>`
-).join('\n');
+  const repoLines = topRepos.map((repo, idx) =>
+    `  <text x="42" y="${88 + idx * 24}" fill="${theme.link}" font-size="14" font-weight="600" font-family="${font}">${esc(repo)}</text>`
+  ).join('\n');
 
-const codeMb = (totalDiskKb / 1024).toFixed(1);
-const footerText = esc(`Live GitHub Stats · ${totalCommits} commits · ${repos.length} public repos · ${codeMb} MB · ${totalLangCount} languages · Auto-synced via GitHub Actions`);
+  const andOther = otherCount > 0
+    ? `  <text x="42" y="${88 + topRepos.length * 24}" fill="${theme.text}" font-size="14" font-weight="400" font-family="${font}">and ${otherCount} other ${otherCount === 1 ? 'repository' : 'repositories'}</text>`
+    : '';
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Live GitHub Developer Radar">
+  const legendY0 = 196;
+  const legendItems = series.map((s, idx) => `
+  <g transform="translate(20, ${legendY0 + idx * 26})">
+    <circle cx="5" cy="0" r="5" fill="${s.color}" />
+    <text x="20" y="0" fill="${theme.text}" font-size="13.5" font-weight="500" font-family="${font}" dominant-baseline="central">${esc(s.name)}</text>
+  </g>`).join('');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Activity and Skill Overview">
   <defs>
     <filter id="dotGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="1.8" result="blur" />
+      <feGaussianBlur stdDeviation="1.4" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
   </defs>
-  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="#16181c" stroke="#2b313a" stroke-width="1.5" />
-  <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#d0d4dc" stroke-width="1.5" stroke-opacity="0.85" />
+
+  <!-- Left column: GitHub-native Activity & Skill Overview -->
+  <text x="16" y="34" fill="${theme.text}" font-size="15" font-weight="600" font-family="${font}">Activity &amp; Skill Overview</text>
+  <g transform="translate(16, 61)" fill="${theme.muted}">
+    <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" />
+  </g>
+  <text x="42" y="66" fill="${theme.text}" font-size="14" font-weight="400" font-family="${font}">Active repositories</text>
+${repoLines}
+${andOther}
+
+  <text x="16" y="164" fill="${theme.muted}" font-size="13" font-weight="400" font-family="${font}">${esc(`${totalCommits} commits · ${repos.length} public repos · ${codeMb} MB · ${totalLangCount} languages`)}</text>
+${legendItems}
+  <text x="16" y="330" fill="${theme.muted}" font-size="12" font-weight="400" font-family="${font}">Auto-synced via GitHub Actions</text>
+
+  <!-- Center hairline divider matching GitHub's native Activity overview -->
+  <line x1="398" y1="20" x2="398" y2="340" stroke="${theme.divider}" stroke-width="1" />
+
+  <!-- Right column: 7-axis neon radar -->
+  <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${theme.ring}" stroke-width="1.35" stroke-opacity="${theme.ringOp}" />
 ${spokes}
 ${polygons}
 ${labels}
-${legend}
-  <text x="${cx}" y="536" fill="#8b949e" font-size="12.5" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central">${footerText}</text>
 </svg>
 `;
+}
 
-writeFileSync(OUT_SVG, svg);
+for (const theme of Object.values(THEMES)) {
+  writeFileSync(join(ROOT, theme.file), buildSvg(theme));
+}
+
 console.log(JSON.stringify({
   user: USER,
   repos: repos.length,
   totalCommits,
   codeMb,
   totalLangCount,
-  lyActiveDays,
-  accountVals: accountVals.map(v => +v.toFixed(3)),
-  webVals: webVals.map(v => +v.toFixed(3)),
-  toolVals: toolVals.map(v => +v.toFixed(3)),
+  topRepos,
+  otherCount,
 }, null, 2));

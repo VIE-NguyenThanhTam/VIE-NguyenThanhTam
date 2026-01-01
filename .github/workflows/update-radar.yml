@@ -16,19 +16,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Generate real-data radar SVG
+      - name: Generate real-data radar SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
         run: node scripts/generate-radar.mjs
       - name: Commit updated radar if changed
         run: |
-          if git diff --quiet radar-stats.svg; then
+          if git diff --quiet radar-stats-dark.svg radar-stats-light.svg; then
             echo "No stat changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add radar-stats.svg
+          git add radar-stats-dark.svg radar-stats-light.svg
           git commit -m "chore: auto-update radar stats"
           git push

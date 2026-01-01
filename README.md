@@ -1,14 +1,5 @@
-<div align="center">
-
-### Live Developer Radar
-
-<img src="./radar-stats.svg" alt="Live GitHub Developer Radar" width="680" />
-
-</div>
-
----
-
-### Dự án nổi bật
-
-- **[vat-li-nang-luong-3d](https://github.com/VIE-NguyenThanhTam/vat-li-nang-luong-3d)** — Sách vật lí tương tác 3D về năng lượng bằng tiếng Việt ([Xem trực tiếp trên trình duyệt](https://vie-nguyenthanhtam.github.io/vat-li-nang-luong-3d/))
-- **[agy-fast-neo](https://github.com/VIE-NguyenThanhTam/agy-fast-neo)** — Plugin tối ưu độ trễ, token-quota và tool-call cho Google Antigravity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./radar-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./radar-stats-light.svg" />
+  <img alt="Activity &amp; Skill Overview" src="./radar-stats-dark.svg" width="100%" />
+</picture>
