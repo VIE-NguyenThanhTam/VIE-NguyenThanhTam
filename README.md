@@ -1,8 +1,8 @@
 <div align="center">
 
-### Developer Skill & Project Radar
+### Live Developer Radar
 
-<img src="./radar-stats.svg" alt="Developer Skill & Project Radar" width="680" />
+<img src="./radar-stats.svg" alt="Live GitHub Developer Radar" width="680" />
 
 </div>
 
