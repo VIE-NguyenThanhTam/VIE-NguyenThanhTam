@@ -17,13 +17,13 @@
   <line x1="210" y1="175" x2="85.2" y2="203.5" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
   <line x1="210" y1="175" x2="109.9" y2="95.2" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
   <g>
-    <polygon points="210.0,77.8 305.2,99.1 320.9,200.3 262.3,283.5 164.4,269.8 110.5,197.7 119.4,102.7" fill="#2f81f7" fill-opacity="0.22" stroke="#2f81f7" stroke-width="2.4" stroke-linejoin="round" />
+    <polygon points="210.0,77.8 305.2,99.1 320.9,200.3 262.3,283.5 164.4,269.8 109.6,197.9 119.4,102.7" fill="#2f81f7" fill-opacity="0.22" stroke="#2f81f7" stroke-width="2.4" stroke-linejoin="round" />
     <circle cx="210.0" cy="77.8" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="305.2" cy="99.1" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="320.9" cy="200.3" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="262.3" cy="283.5" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="164.4" cy="269.8" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
-    <circle cx="110.5" cy="197.7" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <circle cx="109.6" cy="197.9" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="119.4" cy="102.7" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
   </g>
   <g>
