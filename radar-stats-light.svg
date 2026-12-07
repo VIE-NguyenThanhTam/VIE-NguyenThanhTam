@@ -17,33 +17,33 @@
   <line x1="210" y1="175" x2="85.2" y2="203.5" stroke="#656d76" stroke-width="1" stroke-opacity="0.35" />
   <line x1="210" y1="175" x2="109.9" y2="95.2" stroke="#656d76" stroke-width="1" stroke-opacity="0.35" />
   <g>
-    <polygon points="210.0,68.6 305.2,99.1 320.9,200.3 262.3,283.6 164.4,269.8 109.6,197.9 119.4,102.7" fill="#0969da" fill-opacity="0.22" stroke="#0969da" stroke-width="2.4" stroke-linejoin="round" />
-    <circle cx="210.0" cy="68.6" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
-    <circle cx="305.2" cy="99.1" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
+    <polygon points="210.0,62.1 305.6,98.8 320.9,200.3 263.3,285.6 164.4,269.8 101.3,199.8 119.4,102.7" fill="#0969da" fill-opacity="0.22" stroke="#0969da" stroke-width="2.4" stroke-linejoin="round" />
+    <circle cx="210.0" cy="62.1" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
+    <circle cx="305.6" cy="98.8" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
     <circle cx="320.9" cy="200.3" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
-    <circle cx="262.3" cy="283.6" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
+    <circle cx="263.3" cy="285.6" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
     <circle cx="164.4" cy="269.8" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
-    <circle cx="109.6" cy="197.9" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
+    <circle cx="101.3" cy="199.8" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
     <circle cx="119.4" cy="102.7" r="5.5" fill="#0969da" filter="url(#dotGlow)" />
   </g>
   <g>
-    <polygon points="210.0,102.5 274.3,123.7 325.6,201.4 256.5,271.5 185.2,226.5 141.8,190.6 151.8,128.6" fill="#d91b68" fill-opacity="0.26" stroke="#d91b68" stroke-width="2.4" stroke-linejoin="round" />
+    <polygon points="210.0,102.5 274.3,123.7 325.6,201.4 256.5,271.5 185.2,226.5 131.8,192.8 151.8,128.6" fill="#d91b68" fill-opacity="0.26" stroke="#d91b68" stroke-width="2.4" stroke-linejoin="round" />
     <circle cx="210.0" cy="102.5" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
     <circle cx="274.3" cy="123.7" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
     <circle cx="325.6" cy="201.4" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
     <circle cx="256.5" cy="271.5" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
     <circle cx="185.2" cy="226.5" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
-    <circle cx="141.8" cy="190.6" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
+    <circle cx="131.8" cy="192.8" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
     <circle cx="151.8" cy="128.6" r="5.5" fill="#d91b68" filter="url(#dotGlow)" />
   </g>
   <g>
-    <polygon points="210.0,106.3 304.1,100.0 237.5,181.3 256.2,271.0 185.2,226.5 124.4,194.5 133.6,114.1" fill="#1a7f37" fill-opacity="0.22" stroke="#1a7f37" stroke-width="2.4" stroke-linejoin="round" />
-    <circle cx="210.0" cy="106.3" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
+    <polygon points="210.0,95.4 304.1,100.0 237.5,181.3 258.1,274.9 185.2,226.5 120.9,195.3 133.6,114.1" fill="#1a7f37" fill-opacity="0.22" stroke="#1a7f37" stroke-width="2.4" stroke-linejoin="round" />
+    <circle cx="210.0" cy="95.4" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
     <circle cx="304.1" cy="100.0" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
     <circle cx="237.5" cy="181.3" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
-    <circle cx="256.2" cy="271.0" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
+    <circle cx="258.1" cy="274.9" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
     <circle cx="185.2" cy="226.5" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
-    <circle cx="124.4" cy="194.5" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
+    <circle cx="120.9" cy="195.3" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
     <circle cx="133.6" cy="114.1" r="5.5" fill="#1a7f37" filter="url(#dotGlow)" />
   </g>
   <text x="210.0" y="27.0" fill="#1f2328" font-size="13.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" dominant-baseline="central" transform="rotate(0 210.0 27.0)">Commits</text>
