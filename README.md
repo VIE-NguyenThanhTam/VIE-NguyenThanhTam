@@ -5,11 +5,11 @@
 ### Activity & Skill Overview
 
 Active repositories:
+- [VIE-NguyenThanhTam/ocean-storm](https://github.com/VIE-NguyenThanhTam/ocean-storm)
 - [VIE-NguyenThanhTam/Neon-Fast](https://github.com/VIE-NguyenThanhTam/Neon-Fast)
-- [VIE-NguyenThanhTam/vat-li-nang-luong-3d](https://github.com/VIE-NguyenThanhTam/vat-li-nang-luong-3d) ([Live 3D](https://vie-nguyenthanhtam.github.io/vat-li-nang-luong-3d/))
-- and 1 other repository
+- and 2 other repositories
 
-`19 commits` · `3 public repos` · `3.4 MB` · `6 languages`
+`22 commits` · `4 public repos` · `3.6 MB` · `6 languages`
 
 <img src="./dots/blue.svg" width="10" height="10" alt="Blue" /> **Account Total**<br/>
 <img src="./dots/pink.svg" width="10" height="10" alt="Magenta" /> **Web & 3D Focus**<br/>
