@@ -17,8 +17,8 @@
   <line x1="210" y1="175" x2="85.2" y2="203.5" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
   <line x1="210" y1="175" x2="109.9" y2="95.2" stroke="#8b949e" stroke-width="1" stroke-opacity="0.38" />
   <g>
-    <polygon points="210.0,57.0 305.9,98.5 329.8,202.3 263.3,285.7 160.1,278.6 94.5,201.4 118.2,101.8" fill="#2f81f7" fill-opacity="0.22" stroke="#2f81f7" stroke-width="2.4" stroke-linejoin="round" />
-    <circle cx="210.0" cy="57.0" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
+    <polygon points="210.0,56.1 305.9,98.5 329.8,202.3 263.3,285.7 160.1,278.6 94.5,201.4 118.2,101.8" fill="#2f81f7" fill-opacity="0.22" stroke="#2f81f7" stroke-width="2.4" stroke-linejoin="round" />
+    <circle cx="210.0" cy="56.1" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="305.9" cy="98.5" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="329.8" cy="202.3" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
     <circle cx="263.3" cy="285.7" r="5.5" fill="#2f81f7" filter="url(#dotGlow)" />
