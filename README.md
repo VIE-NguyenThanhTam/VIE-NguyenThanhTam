@@ -5,11 +5,11 @@
 ### Activity & Skill Overview
 
 Active repositories:
+- [VIE-NguyenThanhTam/freenote-web](https://github.com/VIE-NguyenThanhTam/freenote-web)
 - [VIE-NguyenThanhTam/ocean-storm](https://github.com/VIE-NguyenThanhTam/ocean-storm)
-- [VIE-NguyenThanhTam/Neon-Fast](https://github.com/VIE-NguyenThanhTam/Neon-Fast)
-- and 2 other repositories
+- and 3 other repositories
 
-`40 commits` · `4 public repos` · `3.7 MB` · `6 languages`
+`43 commits` · `5 public repos` · `3.7 MB` · `6 languages`
 
 <img src="./dots/blue.svg" width="10" height="10" alt="Blue" /> **Account Total**<br/>
 <img src="./dots/pink.svg" width="10" height="10" alt="Magenta" /> **Web & 3D Focus**<br/>
